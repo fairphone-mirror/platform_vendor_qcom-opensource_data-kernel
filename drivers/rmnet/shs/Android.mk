@@ -17,7 +17,7 @@ LOCAL_MODULE := rmnet_shs.ko
 LOCAL_SRC_FILES := rmnet_shs_main.c rmnet_shs_config.c rmnet_shs_wq.c rmnet_shs_freq.c rmnet_shs_wq_mem.c rmnet_shs_wq_genl.c
 
 RMNET_SHS_BLD_DIR := ../../vendor/qcom/opensource/data-kernel/drivers/rmnet/shs
-DLKM_DIR := ./device/qcom/common/dlkm
+DLKM_DIR := $(FP_PATH)/dlkm
 
 KBUILD_OPTIONS := $(RMNET_SHS_BLD_DIR)
 

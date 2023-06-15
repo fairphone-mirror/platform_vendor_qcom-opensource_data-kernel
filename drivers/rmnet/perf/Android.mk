@@ -25,7 +25,7 @@ LOCAL_C_INCLUDES := $(LOCAL_PATH)/../../../../../../../kernel/msm-4.19/include/
 endif #End of check for kona include
 
 RMNET_PERF_BLD_DIR := ../../vendor/qcom/opensource/data-kernel/drivers/rmnet/perf
-DLKM_DIR := ./device/qcom/common/dlkm
+DLKM_DIR := $(FP_PATH)/dlkm
 
 KBUILD_OPTIONS := $(RMNET_PERF_BLD_DIR)
 
