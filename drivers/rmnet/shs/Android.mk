@@ -21,7 +21,6 @@ DLKM_DIR := $(FP_PATH)/dlkm
 
 KBUILD_OPTIONS := $(RMNET_SHS_BLD_DIR)
 
-$(warning $(DLKM_DIR))
 include $(DLKM_DIR)/AndroidKernelModule.mk
 
 endif #End of Check for target
